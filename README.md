@@ -1,99 +1,49 @@
-# Hunter – Building GPT from Scratch
+# Hunter — Building GPT from Scratch
 
-**Hunter** is a learning project focused on understanding how Large Language Models (LLMs) work by implementing language models from scratch using Python and PyTorch.
+> Understanding how Large Language Models work by implementing them from the ground up in Python and PyTorch — no pre-trained shortcuts.
 
-The goal is to understand the fundamentals of GPT architecture, tokenization, training, and text generation rather than simply using pre-trained models.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-Educational-6f42c1)
 
-## Project Goals
+## Goals
 
-- Understand how language models predict the next token.
-- Learn character-level tokenization.
-- Implement a Bigram Language Model.
-- Understand neural networks and embeddings.
-- Explore the fundamentals of the Transformer architecture.
-- Progress toward building a GPT model from scratch.
+- Understand next-token prediction from first principles
+- Implement character-level tokenization and encoding/decoding
+- Train a **Bigram Language Model** with batched data loading and loss evaluation
+- Progress toward self-attention, Transformer blocks, and a full GPT
 
-## Project Structure
+## Files
 
-```text
-Hunter/
-│
-├── input.txt       # Training dataset
-├── train.py        # Initial model training experiments
-├── bigram.py       # Bigram language model
-├── .gitignore      # Files ignored by Git
-└── README.md       # Project documentation
-```
-
-## Technologies Used
-
-- Python
-- PyTorch
-- Git and GitHub
-- VS Code
+| File | Description |
+|---|---|
+| `bigram.py` | Bigram language model with token embeddings, Adam optimizer, train/val loss, and text generation |
+| `input.txt` | Tiny Shakespeare training corpus |
+| `train.py` | Scratch space for training experiments |
 
 ## Getting Started
 
-### 1. Clone the repository
-
 ```bash
 git clone https://github.com/lokendradhami967-a11y/Hunter.git
-```
-
-### 2. Navigate to the project
-
-```bash
 cd Hunter
-```
-
-### 3. Create a virtual environment
-
-```bash
 python -m venv .venv
-```
-
-### 4. Activate the environment (Windows)
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-### 5. Install dependencies
-
-Install PyTorch using the instructions at:
-
-https://pytorch.org/get-started/locally/
-
-### 6. Run the Bigram model
-
-```bash
+# activate .venv, then install PyTorch from https://pytorch.org/get-started/locally/
 python bigram.py
 ```
 
-## Learning Roadmap
+## Roadmap
 
-- [x] Initialize Git and GitHub repository.
-- [x] Prepare the initial project structure.
-- [x] Start implementing the Bigram model.
-- [ ] Understand tokenization and vocabulary.
-- [ ] Implement a more advanced neural language model.
-- [ ] Learn self-attention.
-- [ ] Implement Transformer blocks.
-- [ ] Build a GPT model.
-- [ ] Train and generate text.
+- [x] Character-level tokenizer & Bigram model
+- [ ] Self-attention & multi-head attention
+- [ ] Transformer blocks
+- [ ] Full GPT training & generation
 
-## Learning Resources
+## Resources
 
-- [Let's build GPT: from scratch, in code](https://www.youtube.com/watch?v=kCc8FmEb1nY) – Andrej Karpathy
+- [Let's build GPT: from scratch, in code — Andrej Karpathy](https://www.youtube.com/watch?v=kCc8FmEb1nY)
 - [PyTorch Documentation](https://pytorch.org/docs/stable/index.html)
 - [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 
-## Project Vision
-
-The long-term vision of Hunter is to build a GPT-style language model from the ground up while understanding the mathematics, neural networks, and engineering behind modern LLMs.
-
-**Learning by building. Understanding by experimenting.**
-
 ---
 
-*This project is under active development.*
+*Learning by building. Understanding by experimenting.*
